@@ -1,0 +1,34 @@
+{
+  "deals": [
+    {
+      "name": "Padaria Horizonte",
+      "stage": "proposal",
+      "value": 15400,
+      "probability": 55,
+      "owner": "Lia",
+      "days": 7
+    },
+    {
+      "name": "Hotel Serra Azul",
+      "stage": "negotiation",
+      "value": 28900,
+      "probability": 80,
+      "owner": "Mara",
+      "days": 38
+    },
+    {
+      "name": "Livraria Página Viva",
+      "stage": "won",
+      "value": 8900,
+      "owner": "Lia",
+      "days": 3
+    },
+    {
+      "name": "Petshop Bicho Solto",
+      "stage": "lost",
+      "value": 5100,
+      "owner": "Lia",
+      "days": 14
+    }
+  ]
+}
